@@ -1,0 +1,34 @@
+{
+  "properties": [
+    {
+      "name": "app.jwt.segredo",
+      "type": "java.lang.String",
+      "description": "Chave secreta em Base64 usada para assinar os tokens JWT (HS256)."
+    },
+    {
+      "name": "app.jwt.expiracao-ms",
+      "type": "java.lang.Long",
+      "description": "Tempo de validade do token JWT, em milissegundos."
+    },
+    {
+      "name": "app.cors.origens",
+      "type": "java.lang.String[]",
+      "description": "Origens liberadas no CORS para as rotas /api/**, separadas por vírgula."
+    },
+    {
+      "name": "app.admin.nome",
+      "type": "java.lang.String",
+      "description": "Nome do administrador criado na inicialização."
+    },
+    {
+      "name": "app.admin.email",
+      "type": "java.lang.String",
+      "description": "E-mail do administrador criado na inicialização."
+    },
+    {
+      "name": "app.admin.senha",
+      "type": "java.lang.String",
+      "description": "Senha do administrador criado na inicialização."
+    }
+  ]
+}
