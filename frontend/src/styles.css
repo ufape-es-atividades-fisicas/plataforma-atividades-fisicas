@@ -1,1 +1,268 @@
-/* You can add global styles to this file, and also import other style files */
+/* Identidade visual */
+:root {
+  /* Cores principais */
+  --color-primary: #16a36a;
+  --color-primary-dark: #123b2c;
+  --color-primary-light: #e8f5ee;
+
+  /* Cores de apoio */
+  --color-background: #f4f7f5;
+  --color-surface: #ffffff;
+  --color-text: #26332c;
+  --color-text-secondary: #68756d;
+  --color-border: #dce5df;
+  --color-danger: #dc3545;
+
+  /* Tipografia */
+  --font-family: "Inter", "Segoe UI", Arial, sans-serif;
+
+  /* Tamanhos */
+  --font-size-small: 0.875rem;
+  --font-size-normal: 1rem;
+  --font-size-medium: 1.25rem;
+  --font-size-large: 1.75rem;
+  --font-size-title: 2.25rem;
+
+  /* Espaçamentos e bordas */
+  --radius-small: 6px;
+  --radius-medium: 12px;
+  --radius-large: 18px;
+
+  --shadow-card: 0 4px 15px rgba(18, 59, 44, 0.08);
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-normal);
+  background-color: var(--color-background);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* TÍTULOS E TEXTOS */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: var(--font-size-title);
+}
+
+h2 {
+  font-size: var(--font-size-large);
+}
+
+h3 {
+  font-size: var(--font-size-medium);
+}
+
+p {
+  color: var(--color-text-secondary);
+}
+
+/* BOTÕES PADRONIZADOS */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--radius-small);
+  font-weight: 600;
+  transition: background-color 0.2s ease,
+              transform 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.btn-secondary:hover {
+  background-color: #d5ecdf;
+}
+
+.btn-danger {
+  background-color: var(--color-danger);
+  color: #ffffff;
+}
+
+/* FORMULÁRIOS */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+label {
+  color: var(--color-text);
+  font-weight: 600;
+  font-size: var(--font-size-small);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-small);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(22, 163, 106, 0.12);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #9aa69e;
+}
+
+/*
+   6. CARDS E CONTAINERS */
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* MENU E NAVEGAÇÃO */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background-color: var(--color-primary-dark);
+  color: #ffffff;
+}
+
+.navbar a {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+}
+
+/* ADAPTAÇÃO */
+
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .container {
+    padding: 16px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .navbar nav {
+    width: 100%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
+
+  .card {
+    max-width: 700px;
+    margin-top: 20px;
+}
+  .navbar h2 {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
